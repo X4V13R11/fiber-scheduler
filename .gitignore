@@ -1,0 +1,10 @@
+.zig-cache/
+zig-out/
+*.o
+/custom_stack
+/custom_stack2
+/scheduler_basic_demo
+/scheduler_demo
+/scheduler_yield_demo
+core
+core.*
